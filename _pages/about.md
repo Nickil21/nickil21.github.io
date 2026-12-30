@@ -12,13 +12,12 @@ author_profile: true
 show_tweet: false
 ---
 # About Me
-I am a final-year PhD student at the [Institute for Language, Cognition and Computation](http://web.inf.ed.ac.uk/ilcc/) (School of Informatics)
-academic unit of the [University of Edinburgh](https://www.ed.ac.uk/). My PhD studies is fully-funded by the UKRI CDT in Natural Language Processing Scholarship. I am grateful to be supervised by Prof. [Shay Cohen](http://homepages.inf.ed.ac.uk/scohen/) and Prof. [Antonio Vergari](http://nolovedeeplearning.com/). I am also a member of the [Cohort](https://bollin.inf.ed.ac.uk/) and [APRIL](https://april-tools.github.io/) research labs.
 
-My broad interests are in the intersection of Machine Learning, Natural Language Processing, and Information Retrieval.
-Specifically, I am currently interested in evaluating the robustness of language models in comprehending semantics for generating code.
+Hi! I am Nickil Maveli, a final-year PhD student at the [Institute for Language, Cognition and Computation](http://web.inf.ed.ac.uk/ilcc/) (ILCC), [University of Edinburgh](https://www.ed.ac.uk/), funded by the UKRI CDT in Natural Language Processing Scholarship. I am grateful to be supervised by Prof. [Shay Cohen](http://homepages.inf.ed.ac.uk/scohen/) and Prof. [Antonio Vergari](http://nolovedeeplearning.com/), and I am a member of the [Cohort](https://bollin.inf.ed.ac.uk/) and [APRIL](https://april-tools.github.io/) research labs.
 
-During the summer of 2021, I worked with [Red Hen Lab](https://www.redhenlab.org/) and [FrameNet Brazil](https://www2.ufjf.br/framenetbr-en/) as a [Google Summer of Code](https://summerofcode.withgoogle.com/) student. Previously, I worked at [Cookpad](https://cookpad.com/uk) and [Niki](https://en.wikipedia.org/wiki/Niki.ai) on building NLP capabilities for a recipe-sharing platform and a conversational AI system, respectively. In addition, I actively participated in crowd-sourced machine learning contests for several years, placing in the money on multiple occasions.
+My research focuses on **LLMs for Code** — specifically, how well large language models understand code at a semantic level, beyond surface-level generation. I build benchmarks and evaluation frameworks that probe deeper code comprehension: reasoning about functional equivalence, understanding execution via invertibility, and distinguishing genuine algorithmic synthesis from memorized retrieval. I am also interested in low-resource code translation and how program structure can guide learning.
+
+Previously, I interned at [Huawei Edinburgh Research Center](https://www.huawei.com/uk/) (2024). Before my PhD, I worked at [Cookpad](https://cookpad.com/uk) on NLP for recipe understanding and at [Niki](https://en.wikipedia.org/wiki/Niki.ai) on conversational AI. In 2021, I participated in [Google Summer of Code](https://summerofcode.withgoogle.com/) with [Red Hen Lab](https://www.redhenlab.org/) and [FrameNet Brazil](https://www2.ufjf.br/framenetbr-en/). I am also a [Kaggle Competitions Expert](http://kaggle.com/nickil21), having placed in the top 2% across multiple international ML challenges.
 
 
 # News
