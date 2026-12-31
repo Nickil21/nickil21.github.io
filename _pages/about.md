@@ -14,7 +14,7 @@ show_tweet: false
 # About Me
 
 <div class="notice--warning">
-  <i class="fas fa-search"></i> <strong>I am on the job market</strong> for research scientist and postdoctoral positions. Feel free to reach out!
+  <i class="fas fa-search"></i> <strong>I am on the job market</strong> for research scientist and postdoctoral positions from summer 2027 onwards. Feel free to reach out!
 </div>
 
 Hi! I am Nickil Maveli, a final-year PhD student at the [Institute for Language, Cognition and Computation](http://web.inf.ed.ac.uk/ilcc/) (ILCC), [University of Edinburgh](https://www.ed.ac.uk/), funded by the UKRI CDT in Natural Language Processing Scholarship. I am grateful to be supervised by Prof. [Shay Cohen](http://homepages.inf.ed.ac.uk/scohen/) and Prof. [Antonio Vergari](http://nolovedeeplearning.com/), and I am a member of the [Cohort](https://bollin.inf.ed.ac.uk/) and [APRIL](https://april-tools.github.io/) research labs.
