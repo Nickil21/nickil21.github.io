@@ -6,3 +6,43 @@
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+// Compact publications page
+.layout--splash .feature__item--left,
+.layout--splash .feature__item--right {
+  margin-bottom: 0.5em;
+
+  .archive__item {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+  }
+
+  .archive__item-teaser {
+    flex: 0 0 120px;
+    max-width: 120px;
+
+    img { margin: 0; }
+  }
+
+  .archive__item-body {
+    flex: 1;
+    padding: 0;
+
+    .archive__item-excerpt {
+      margin: 0;
+      font-size: 0.85em;
+
+      br { display: none; }
+      p { margin: 0.2em 0; }
+    }
+  }
+}
+
+.layout--splash .feature__wrapper {
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5em;
+
+  &:last-child { border-bottom: none; }
+}
