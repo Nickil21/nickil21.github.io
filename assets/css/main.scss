@@ -10,17 +10,17 @@
 // Compact publications and competitions pages
 .layout--splash .feature__item--left,
 .layout--splash .feature__item--right {
-  margin-bottom: 0;
+  margin-bottom: 0.5em;
 
   .archive__item {
     display: flex;
     align-items: center;
-    gap: 0.75em;
+    gap: 1.25em;
   }
 
   .archive__item-teaser {
-    flex: 0 0 100px;
-    max-width: 100px;
+    flex: 0 0 150px;
+    max-width: 150px;
 
     img { margin: 0; }
   }
@@ -29,25 +29,21 @@
     flex: 1;
     padding: 0;
 
-    .archive__item-title { font-size: 0.9em; margin: 0 0 0.1em 0; }
-
     .archive__item-excerpt {
       margin: 0;
-      font-size: 0.8em;
+      font-size: 0.875em;
 
       br { display: none; }
-      p { margin: 0.1em 0; }
+      p { margin: 0.3em 0; }
     }
-
-    .btn { padding: 0.2em 0.6em; font-size: 0.75em; margin-top: 0.3em; }
   }
 }
 
 .layout--splash .feature__wrapper {
-  margin-bottom: 0;
+  margin-bottom: 0.5em;
   border-bottom: 1px solid #eee;
-  padding-bottom: 0.4em;
-  padding-top: 0.4em;
+  padding-bottom: 0.75em;
+  padding-top: 0.25em;
 
   &:last-child { border-bottom: none; }
 }
