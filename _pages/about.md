@@ -17,9 +17,9 @@ show_tweet: false
   <i class="fas fa-search"></i> <strong>I am on the job market</strong> for research scientist and postdoctoral positions. Feel free to reach out!
 </div>
 
-*Most benchmarks tell us what LLMs can generate. I want to know what they comprehend. Code, with its precise semantics and executable ground truth, is the ideal lens for that question.*
-
 Hi! I am Nickil Maveli, a final-year PhD student at the [Institute for Language, Cognition and Computation](http://web.inf.ed.ac.uk/ilcc/) (ILCC), [University of Edinburgh](https://www.ed.ac.uk/), funded by the UKRI CDT in Natural Language Processing Scholarship. I am grateful to be supervised by Prof. [Shay Cohen](http://homepages.inf.ed.ac.uk/scohen/) and Prof. [Antonio Vergari](http://nolovedeeplearning.com/), and I am a member of the [Cohort](https://bollin.inf.ed.ac.uk/) and [APRIL](https://april-tools.github.io/) research labs.
+
+*Most benchmarks tell us what LLMs can generate. I want to know what they comprehend. Code, with its precise semantics and executable ground truth, is the ideal lens for that question.*
 
 My research focuses on **LLMs for Code**, specifically on how well large language models understand code at a semantic level, beyond surface-level generation. I build benchmarks and evaluation frameworks that probe deeper code comprehension: reasoning about functional equivalence, understanding execution via invertibility, and distinguishing genuine algorithmic synthesis from memorized retrieval. I am also interested in low-resource code translation and how program structure can guide learning.
 
